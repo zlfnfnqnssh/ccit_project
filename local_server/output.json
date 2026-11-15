@@ -1,0 +1,18 @@
+{
+  "question": "로컬에 있는 wickr Me에 대한 모든 정보를 줘\n키워드 : wickr",
+  "keywords": ["wickr"],
+  "ARTIFACT": ["ARTIFACT_PREFETCH", "ARTIFACT_AMCACHE", "ARTIFACT_REGISTRY"],
+  "EVENT": ["EVENT_EXECUTED", "EVENT_CREATE"],
+  "AREA": ["AREA_APPDATA_LOCAL", "AREA_APPDATA_ROAMING", "AREA_PROGRAMFILES"],
+  "SEC": ["SEC_EXECUTABLE"],
+  "FORMAT": ["FORMAT_DATABASE", "FORMAT_EXECUTABLE", "FORMAT_CONFIG"],
+  "ACT": ["ACT_COMMUNICATION", "ACT_EXECUTE", "ACT_INSTALL"],
+  "TIME": [],
+  "STATE": ["STATE_ACTIVE"],
+  "time_parsed": {
+    "type": "none",
+    "start": null,
+    "end": null
+  },
+  "reason": "Wickr Me 메신저의 설치(Registry, Amcache), 실행(Prefetch) 흔적과 주요 데이터 저장 경로(AppData) 및 데이터베이스 파일 등을 포괄적으로 탐색하도록 태그를 구성했습니다."
+}

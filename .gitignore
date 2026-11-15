@@ -1,0 +1,7 @@
+logs/
+local_server/node_modules/
+local_server/runs/
+.venv/
+__pycache__/
+node_modules/
+*.log
